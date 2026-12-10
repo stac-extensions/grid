@@ -236,6 +236,9 @@ that of the 7.5-minute quad, followed by NE, NW, SW, or SE for the DOQQ.
   1° between 60° S and 60° N, 2° between 60° and 80° N/S, and 4° between 80° and 90° N/S.
   The code refers to the lower left (south-west) corner of the tile, as in the tile names of the
   TanDEM-X products (e.g., `TDM1_DEM__30_N61E016`).
+  As the code gives the south-west corner, the 1° wide tiles are `N00` to `N59` and `S01` to `S60`,
+  the 2° wide tiles `N60` to `N79` and `S61` to `S80`, and the 4° wide tiles `N80` to `N89` and `S81` to `S90`.
+  The tiles are the same for all pixel spacings of the products (0.4, 1 and 3 arcseconds).
   The longitude of 2° wide tiles is a multiple of 2 and the longitude of 4° wide tiles is a multiple of 4,
   e.g., `TDM-N61E016` covers 16° E to 18° E and there is no tile `TDM-N61E017`.
   This differs from the Copernicus DEM grid (`CDEM`), which has 1° × 1° tiles at all latitudes.
